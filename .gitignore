@@ -10,3 +10,4 @@ __pycache__/
 
 # Raw screen recordings (converted to GIFs in images/)
 *.mov
+data/raw/
