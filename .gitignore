@@ -9,4 +9,4 @@ __pycache__/
 .DS_Store
 
 # Raw screen recordings (converted to GIFs in images/)
-*.mov.venv/
+*.mov
